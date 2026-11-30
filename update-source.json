@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "product": "YiSaoTianXia",
+    "schema": 1,
+    "kind": "update-source",
+    "sequence": 1796031185,
+    "issued_at": 1796031185,
+    "expires_at": 1803807185,
+    "sources": [
+      "http://112.74.85.74:18081/yisaotianxia/"
+    ]
+  },
+  "signature": "UvJRAkkTIOIWL7zNxvgwdq0XrEPBhCrk5nbOn3TQ/C2Mo+zlz/AoaXjPTZbgHn1wWhdHeygyeN/KaXz/2dnLDw=="
+}
