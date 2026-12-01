@@ -3,12 +3,12 @@
     "product": "YiSaoTianXia",
     "schema": 1,
     "kind": "update-source",
-    "sequence": 1796114871,
-    "issued_at": 1796114871,
-    "expires_at": 1803890871,
+    "sequence": 1796115088,
+    "issued_at": 1796115088,
+    "expires_at": 1803891088,
     "sources": [
       "http://47.107.83.180:38347/yisaotianxia/"
     ]
   },
-  "signature": "vntfXTKiJT7sl1AqDc5UweYIANdlOhB2X+62whSbV3Z3n5W3oxlR6b29zzQCW7UG+uZnt70/urhn/FurfBxoCA=="
+  "signature": "XlUWjbyW54p0oFq9STTd3UW4yfQbXJI26eIZU+p1BJ2mAvDDiSNRH+kX6fDquv/EOZkwi7lZJHvRFj34CK03BQ=="
 }
